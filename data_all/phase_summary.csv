@@ -292,7 +292,7 @@ project_gid,project_name,canonical_phase,n_tasks,n_completed,n_assignees,first_c
 1209419538333955,Insect Podcast Consult,Post-Project Evaluation,4,0,1,,,,0.0,0.0,0,0,0,0.25
 1209419538333955,Insect Podcast Consult,Pre-Production,5,0,1,,,,0.0,0.0,0,0,0,0.2
 1209419538333955,Insect Podcast Consult,Production,2,2,1,2025-03-27T16:21:00.189000+00:00,2025-03-27T16:21:00.816000+00:00,0,0.0,0.0,0,0,0,0.5
-1215186457850692,Intern/Student Worker Supervising,Media Timetracking,8,0,0,,,,615.0,10.25,0,0,0,0.12
+1215186457850692,Intern/Student Worker Supervising,Media Timetracking,8,0,0,,,,720.0,12.0,0,0,0,0.12
 1212660246856608,Jim Lang Coursera Course,Analysis,3,1,1,2026-01-25T23:19:56.321000+00:00,2026-01-25T23:19:56.321000+00:00,0,0.0,0.0,0,0,0,0.33
 1212660246856608,Jim Lang Coursera Course,Design,10,0,3,,,,0.0,0.0,0,0,0,0.1
 1212660246856608,Jim Lang Coursera Course,Design Development,5,0,2,,,,0.0,0.0,0,0,0,0.2
@@ -383,9 +383,9 @@ project_gid,project_name,canonical_phase,n_tasks,n_completed,n_assignees,first_c
 1207871566050072,NDL Project Tracking & Awareness,Create project - LAITL,8,8,1,2025-08-25T15:28:39.393000+00:00,2026-03-19T13:23:03.603000+00:00,206,0.0,0.0,0,0,0,0.12
 1207871566050072,NDL Project Tracking & Awareness,On Hold,3,0,1,,,,0.0,0.0,0,0,0,0.33
 1207871566050072,NDL Project Tracking & Awareness,Reached out - No response,2,2,1,2025-09-15T18:28:25.518000+00:00,2025-09-16T18:37:55.991000+00:00,1,0.0,0.0,0,0,0,0.5
-1207871566050072,NDL Project Tracking & Awareness,Received Requests - Triage Needed,2,0,1,,,,0.0,0.0,0,0,0,0.5
+1207871566050072,NDL Project Tracking & Awareness,Received Requests - Triage Needed,1,0,1,,,,0.0,0.0,0,0,0,1.0
 1207871566050072,NDL Project Tracking & Awareness,Resolved,8,8,2,2025-09-04T19:21:27.764000+00:00,2026-09-04T14:34:59.131000+00:00,365,0.0,0.0,0,0,0,0.12
-1207871566050072,NDL Project Tracking & Awareness,Under Review by Unit,5,0,1,,,,0.0,0.0,0,0,0,0.2
+1207871566050072,NDL Project Tracking & Awareness,Under Review by Unit,6,0,1,,,,0.0,0.0,0,0,0,0.17
 1213292120696339,NEON - POLS 30022 (Poly Sci),Analysis,3,0,1,,,,0.0,0.0,0,0,0,0.33
 1213292120696339,NEON - POLS 30022 (Poly Sci),Design,13,1,2,2026-03-06T17:44:06.133000+00:00,2026-03-06T17:44:06.133000+00:00,0,600.0,10.0,0,0,0,0.08
 1213292120696339,NEON - POLS 30022 (Poly Sci),Design Development,6,0,2,,,,0.0,0.0,0,0,0,0.17
@@ -407,7 +407,7 @@ project_gid,project_name,canonical_phase,n_tasks,n_completed,n_assignees,first_c
 1209100108497907,ODL Intake,Incoming Projects from Work With Us,18,15,2,2025-07-30T19:33:25.009000+00:00,2026-10-14T17:36:37.926000+00:00,441,0.0,0.0,0,0,0,0.06
 1209100108497907,ODL Intake,Project Created,2,2,0,2025-02-24T19:09:00.047000+00:00,2025-02-24T20:49:45.149000+00:00,0,0.0,0.0,0,0,0,0.5
 1209100108497907,ODL Intake,Reject,2,0,1,,,,0.0,0.0,0,0,0,0.5
-1218012805723892,ODL Internal Canvas Site,Media Timetracking,4,0,0,,,,0.0,0.0,0,0,0,0.25
+1218012805723892,ODL Internal Canvas Site,Media Timetracking,7,0,0,,,,0.0,0.0,0,0,0,0.14
 1208659811898324,ODL Lookbook,Untitled section,4,4,1,2024-11-15T15:30:13.009000+00:00,2025-05-15T14:43:08.312000+00:00,181,1337.0,22.28,0,0,0,0.25
 1213551317973102,ODL Media Studio Sessions,Completed,1,0,0,,,,0.0,0.0,0,0,0,1.0
 1213551317973102,ODL Media Studio Sessions,Incoming Requests,3,0,1,,,,0.0,0.0,0,0,0,0.33
@@ -716,7 +716,7 @@ project_gid,project_name,canonical_phase,n_tasks,n_completed,n_assignees,first_c
 1212638027964018,Ultrasound Communication Video,Analysis,3,0,0,,,,0.0,0.0,0,0,0,0.33
 1212638027964018,Ultrasound Communication Video,Design,9,1,0,2026-04-30T14:25:03.308000+00:00,2026-04-30T14:25:03.308000+00:00,0,270.0,4.5,0,0,0,0.11
 1212638027964018,Ultrasound Communication Video,Design Development,4,0,0,,,,0.0,0.0,0,0,0,0.25
-1212638027964018,Ultrasound Communication Video,Media Timetracking,35,0,1,,,,5595.0,93.25,0,0,0,0.03
+1212638027964018,Ultrasound Communication Video,Media Timetracking,38,0,1,,,,6165.0,102.75,0,0,0,0.03
 1212638027964018,Ultrasound Communication Video,Post-Production,9,0,0,,,,0.0,0.0,0,0,0,0.11
 1212638027964018,Ultrasound Communication Video,Post-Project Evaluation,4,0,0,,,,0.0,0.0,0,0,0,0.25
 1212638027964018,Ultrasound Communication Video,Pre-Production,7,1,0,2026-06-01T14:45:52.878000+00:00,2026-06-01T14:45:52.878000+00:00,0,30.0,0.5,0,0,0,0.14
