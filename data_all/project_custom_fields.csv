@@ -1034,7 +1034,7 @@ project_gid,project_name,custom_field_gid,custom_field_name,resource_subtype,dis
 1217502401824588,Summer Online 2027,1216016157752493,Estimated costs (total),number,0.00,,0,,,,,
 1217502401824588,Summer Online 2027,1216016157752495,Estimated time (total),number,28h 00m,,1680,,,,,
 1217502401824588,Summer Online 2027,1216016157752497,Actual costs (total),number,0.00,,0,,,,,
-1217502401824588,Summer Online 2027,1216016157752503,Actual time (total),number,47h 05m,,2825,,,,,
+1217502401824588,Summer Online 2027,1216016157752503,Actual time (total),number,50h 15m,,3015,,,,,
 1217793330575939,ASCEND Portfolio,1206060337251839,Priority,enum,,,,,,,,
 1217793330575939,ASCEND Portfolio,1208875849398993,ODL Project Status,enum,,,,,,,,
 1217793330575939,ASCEND Portfolio,1217841853661990,Drive Folder URL,text,,,,,,,,
