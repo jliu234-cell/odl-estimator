@@ -985,6 +985,11 @@ project_gid,project_name,task_gid,task_name,section,canonical_phase,assignee,res
 1212638027964018,Ultrasound Communication Video,1221169297095802,11/30 - 12/4,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-02,60.0,1.0
 1212638027964018,Ultrasound Communication Video,1221169297095802,11/30 - 12/4,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-02,120.0,2.0
 1212638027964018,Ultrasound Communication Video,1221169297095802,11/30 - 12/4,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-03,270.0,4.5
+1212638027964018,Ultrasound Communication Video,1221169297095804,12/7 - 12/11,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-08,180.0,3.0
+1212638027964018,Ultrasound Communication Video,1221169297095804,12/7 - 12/11,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-09,300.0,5.0
+1212638027964018,Ultrasound Communication Video,1221169297095804,12/7 - 12/11,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-10,60.0,1.0
+1212638027964018,Ultrasound Communication Video,1221169297095804,12/7 - 12/11,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-10,30.0,0.5
+1212638027964018,Ultrasound Communication Video,1221169297095804,12/7 - 12/11,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-11,45.0,0.75
 1212638027964018,Ultrasound Communication Video,1212660352666713,Create Course Map Document,Design,Design,,Design,Brianna Stines,2026-04-30,30.0,0.5
 1212638027964018,Ultrasound Communication Video,1212638028068004,Develop Learning Objectives,Design,Design,,Design,Brianna Stines,2026-04-30,120.0,2.0
 1212638027964018,Ultrasound Communication Video,1212638028068011,Develop Course Structure / Flow,Design,Design,,Design,Brianna Stines,2026-04-30,120.0,2.0
@@ -1057,6 +1062,8 @@ project_gid,project_name,task_gid,task_name,section,canonical_phase,assignee,res
 1215186457850692,Intern/Student Worker Supervising,1219779218669604,Week of 11/30,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-11-30,30.0,0.5
 1215186457850692,Intern/Student Worker Supervising,1219779218669604,Week of 11/30,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-01,15.0,0.25
 1215186457850692,Intern/Student Worker Supervising,1219779218669604,Week of 11/30,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-02,60.0,1.0
+1215186457850692,Intern/Student Worker Supervising,1219779218669606,Week of 12/7,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-10,60.0,1.0
+1215186457850692,Intern/Student Worker Supervising,1219779218669606,Week of 12/7,Media Timetracking,Media Timetracking,,,Matthew Simmons,2026-12-11,45.0,0.75
 1207473416887619,Sprint: Molecular Neuroscience (Branco),1208066397045779,IVQs in Panopto videos,Development,Development,Brianna Stines,,Brianna Stines,2024-12-02,120.0,2.0
 1207473416887619,Sprint: Molecular Neuroscience (Branco),1208066397045777,Videos on platform (external tool assignments),Development,Development,Brianna Stines,,Brianna Stines,2024-12-02,60.0,1.0
 1207473416887619,Sprint: Molecular Neuroscience (Branco),1208885965211463,handoff document + video recording (in lieu of meeting),Implementation,Implementation,,,Brianna Stines,2024-12-02,1.0,0.017

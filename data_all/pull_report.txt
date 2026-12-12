@@ -1,11 +1,11 @@
 ODL Asana pull report
 =====================
 projects pulled        : 263
-tasks pulled           : 4880
+tasks pulled           : 4882
 phase rows             : 760
 distinct sections      : 238
 project custom fields  : 46 distinct names (2527 values)
-task custom fields     : 160 distinct names (21516 values)
+task custom fields     : 160 distinct names (21518 values)
 time-tracking endpoint : AVAILABLE
 projects with logged hours : 74
 crosswalk applied      : NONE (raw section names used)
