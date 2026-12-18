@@ -38,7 +38,7 @@
   // === BEGIN CALIBRATION (machine-generated — do not edit by hand) ==========
   var CALIBRATION =
   {
-    "provenance": "data_all/time_entries.csv (3,427 entries, 3045.8h, 2024-07-10..2026-12-11, ODL staff time) | 22 full-coverage course-dev projects >=10h (derived/ground_truth.csv); production rates from the 18 of them with >=10h non-PM logging",
+    "provenance": "data_all/time_entries.csv (3,430 entries, 3053.8h, 2024-07-10..2026-12-17, ODL staff time) | 22 full-coverage course-dev projects >=10h (derived/ground_truth.csv); production rates from the 18 of them with >=10h non-PM logging",
     "generated_from": "data_all/derived/calibration.json -- run inject_calibration.py to refresh",
     "archetypeEffort": {
       "course_redesign": {
@@ -64,7 +64,7 @@
         "values": [
           12.0,
           15.5,
-          118.0
+          126.0
         ],
         "p50": 15.5,
         "note": "n<4 -- raw values shown; interpolated quartiles withheld"
@@ -104,8 +104,8 @@
         "p25": 12.0,
         "p50": 13.7,
         "p75": 15.5,
-        "p80": 36.0,
-        "max": 118.0
+        "p80": 37.6,
+        "max": 126.0
       },
       "blendedGenericP50": 11.8,
       "shrinkageW": 0.62
