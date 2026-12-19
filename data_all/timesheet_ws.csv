@@ -5649,8 +5649,11 @@ project_gid,project_name,task_gid,task_name,section,canonical_phase,assignee,res
 ,,,,,,,,Brianna Stines,2026-12-14,90,1.5
 ,,,,,,,,Julia Leopard,2026-12-14,45,0.75
 1212638027964018,Ultrasound Communication Video,1221169297095806,12/14 - 12/18,,,,,Matthew Simmons,2026-12-14,120,2.0
+,,,,,,,,Kevin DeCloedt,2026-12-14,60,1.0
+,,,,,,,,Kevin DeCloedt,2026-12-14,135,2.25
 ,,,,,,,,Julia Leopard,2026-12-15,240,4.0
 ,,,,,,,,Matthew Simmons,2026-12-15,90,1.5
+,,,,,,,,Kevin DeCloedt,2026-12-15,240,4.0
 ,,,,,,,,Brianna Stines,2026-12-16,60,1.0
 ,,,,,,,,Julia Leopard,2026-12-16,180,3.0
 1212638027964018,Ultrasound Communication Video,1221169297095806,12/14 - 12/18,,,,,Matthew Simmons,2026-12-16,180,3.0
@@ -5660,5 +5663,8 @@ project_gid,project_name,task_gid,task_name,section,canonical_phase,assignee,res
 ,,,,,,,,Brianna Stines,2026-12-17,180,3.0
 ,,,,,,,,Brianna Stines,2026-12-17,45,0.75
 ,,,,,,,,Brianna Stines,2026-12-17,45,0.75
+,,,,,,,,Kevin DeCloedt,2026-12-17,180,3.0
 ,,,,,,,,Brianna Stines,2026-12-18,30,0.5
-,,,,,,,,Brianna Stines,2026-12-18,20,0.33
+,,,,,,,,Brianna Stines,2026-12-18,90,1.5
+,,,,,,,,Brianna Stines,2026-12-18,240,4.0
+,,,,,,,,Kevin DeCloedt,2026-12-18,45,0.75
